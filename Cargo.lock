@@ -7072,6 +7072,7 @@ dependencies = [
  "tracing",
  "uv-distribution-filename",
  "uv-distribution-types",
+ "uv-extract",
  "uv-normalize",
  "uv-preview",
  "uv-pypi-types",
@@ -7280,7 +7281,6 @@ version = "0.0.102"
 dependencies = [
  "anstream",
  "anyhow",
- "astral_async_zip",
  "clap",
  "ctrlc",
  "fs-err",
@@ -7296,7 +7296,6 @@ dependencies = [
  "tempfile",
  "thiserror",
  "tokio",
- "tokio-util",
  "toml",
  "toml_edit",
  "tracing",
@@ -7315,6 +7314,7 @@ dependencies = [
  "uv-distribution-types",
  "uv-environment-operations",
  "uv-errors",
+ "uv-extract",
  "uv-fs",
  "uv-git",
  "uv-git-types",
@@ -7347,7 +7347,6 @@ dependencies = [
  "uv-virtualenv",
  "uv-warnings",
  "uv-workspace",
- "zip-codec",
 ]
 
 [[package]]
